@@ -38,7 +38,7 @@ keymap file.
 
 | Path | What |
 |---|---|
-| `config/` | The keymaps, `lily58.conf` (features), `tkl_power.dtsi` (switch-off and wake-up keys), `tkl_brightness.dtsi` (screen brightness key), `west.yml` (ZMK version) |
+| `config/` | The keymaps, `lily58.conf` (features), `lily58_left.conf` (left half only), `tkl_power.dtsi` (switch-off and wake-up keys), `tkl_brightness.dtsi` (screen brightness key), `west.yml` (ZMK version) |
 | `module/` | Behaviors: the screen brightness key (`wheel_step` is for boards with a knob) |
 | `build.yaml` | What GitHub Actions builds |
 
